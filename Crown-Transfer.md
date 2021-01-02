@@ -28,4 +28,4 @@ Si tout s'est bien passé, vous devez avoir quelque chose de similaire à la fig
 
 ## Remarque
 
-Vous devez faire la même chose sur les autres pc avec lesquels vous voulais effectuer le partage des fichier, ensuite les connecter sur un même réseaux.
+Vous devez faire la même chose sur les autres pc avec lesquels vous voulais effectuer le partage des fichier, ensuite connectés les sur un même réseaux.
