@@ -1,1 +1,0 @@
-Crown Transfer est une application qui vous permet de partager des fichiers entre pc
