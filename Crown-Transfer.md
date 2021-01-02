@@ -9,7 +9,8 @@ Télécharger le fichier [ici (windows)](https://github.com/ngerezamechack/crown
 ![](https://user-images.githubusercontent.com/62058632/103458001-32a7d580-4d04-11eb-8551-41a8955e5fe7.PNG)
 
 3. cliquer encore sur "suivant" puis sur "installer" ensuite patienter jusqu'à la fin
-![](https://user-images.githubusercontent.com/62058632/103458012-4d7a4a00-4d04-11eb-9df2-c269997a3568.PNG https://user-images.githubusercontent.com/62058632/103458018-5c60fc80-4d04-11eb-91aa-0743f94cb8f0.PNG)
+![](https://user-images.githubusercontent.com/62058632/103458012-4d7a4a00-4d04-11eb-9df2-c269997a3568.PNG) 
+![](https://user-images.githubusercontent.com/62058632/103458018-5c60fc80-4d04-11eb-91aa-0743f94cb8f0.PNG)
 ![](https://user-images.githubusercontent.com/62058632/103458022-684cbe80-4d04-11eb-92eb-7324fe71d1e5.PNG)
 
 4. si tout s'est bien passé, vous aurez la fenêtre suivante
